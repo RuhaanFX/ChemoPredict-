@@ -1,0 +1,6 @@
+{
+  "name": "CHEMOPREDICT",
+  "description": "Chemotherapy Patient Monitoring System for tracking body temperature, weight, RBC, and WBC trends with configurable lab reference ranges and printable reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
